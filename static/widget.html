@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Widget sample (Leaflet)</title>
+  
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <link rel="stylesheet" href="/static/widget.css" />
+  <script src="https://unpkg.com/@turf/turf@6/turf.min.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="top-controls" role="region" aria-label="Map controls">
+          <label for="layerSelect" class="sr-only">Давхарга сонгох</label>
+          <select id="layerSelect" aria-label="Давхарга сонгох">
+            <option value="b1">ШУТИС - Хичээлийн 1-р байр</option>
+            <option value="b2">ШУТИС - Хичээлийн 2-р байр</option>
+            <option value="b3">ШУТИС - Хичээлийн 3-р байр</option>
+            <option value="b4">ШУТИС - Хичээлийн 4-р байр</option>
+            <option value="b5">ШУТИС - Хичээлийн 5-р байр</option>
+            <option value="b6">ШУТИС - Хичээлийн 6-р байр</option>
+          </select>
+
+          <button id="loadBtn" class="btn">Ачаалах</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+      <div id="map" aria-label="Leaflet map"></div>
+    </main>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="/static/widget.js"></script>
+</body>
+</html>
